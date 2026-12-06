@@ -64,3 +64,6 @@ obj/
 
 # AWS SAM build artifacts
 .aws-sam/
+
+# live/org reads account emails from a local file kept out of the repository.
+infra/live/org/*.auto.tfvars

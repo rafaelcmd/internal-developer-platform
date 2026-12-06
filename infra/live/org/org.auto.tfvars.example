@@ -1,0 +1,3 @@
+# Copy to org.auto.tfvars (gitignored) and fill in. Terraform loads
+# *.auto.tfvars files automatically.
+workload_account_email = "you+idp-dev@example.com"
